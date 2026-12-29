@@ -1,0 +1,157 @@
+{
+  "name": "PawNzZi 应用源",
+  "identifier": "io.github.pawnzzi.sidestore-source",
+  "sourceURL": "https://pawnzzi.github.io/sidestore-source/source.json",
+  "subtitle": "Coda、知乎--、RubyReel 与 HGhubX 的 SideStore / AltStore 合集",
+  "description": "非官方应用源，汇集 Coda、知乎--、RubyReel（Ruby）与 HGhubX 的官方未签名 IPA。所有下载直连各作者的 GitHub Releases，本仓库不转存、不修改、不二次打包 IPA。源清单为 2026-12-29 的版本快照；安装由 SideStore 使用你的 Apple ID 完成签名，请自行确认系统版本与应用条款。",
+  "iconURL": "https://pawnzzi.github.io/sidestore-source/icons/source.png",
+  "website": "https://github.com/PawNzZi/sidestore-source",
+  "tintColor": "#4F46E5",
+  "nsfw": false,
+  "featuredApps": [
+    "wow.caicai.coda",
+    "com.huamurui.ZhihuMinusMinus",
+    "com.example.RubyReel",
+    "com.hghubx.app"
+  ],
+  "apps": [
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "原生音乐客户端 · Native music client",
+      "localizedDescription": "Coda 是独立维护的原生 SwiftUI 音乐客户端，面向 iPhone、iPad 与 Mac。应用本身不内置任何音乐平台，平台与音源由用户自行安装的第三方插件提供，支持原生播放、歌词与歌单管理。\n\niOS 版为未签名 IPA，需要由 SideStore 等工具使用你的 Apple ID 签名安装。安装后请先在「设置 › 插件」添加插件，才能搜索和播放在线内容。",
+      "iconURL": "https://pawnzzi.github.io/sidestore-source/icons/coda.png",
+      "tintColor": "#0069EB",
+      "category": "entertainment",
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T04:15:17Z",
+      "versionDescription": "新增：登录窗口支持「短信验证码」与「网页登录」；新增仅在 iPhone 竖屏可用、默认关闭的实验性「动态封面」。\n\n改进：Mac 输出设备与系统同步；iOS 18 以上统一迷你播放栏与播放页缩放转场。\n\n修复：iOS 18 音乐库快捷入口重复布局导致 CPU 占用过高，以及播放页转场、迷你播放栏显示等问题。",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
+      "versions": [
+        {
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "date": "2026-12-14T04:15:17Z",
+          "localizedDescription": "新增：登录窗口支持「短信验证码」与「网页登录」；新增仅在 iPhone 竖屏可用、默认关闭的实验性「动态封面」。\n\n改进：Mac 输出设备与系统同步；iOS 18 以上统一迷你播放栏与播放页缩放转场。\n\n修复：iOS 18 音乐库快捷入口重复布局导致 CPU 占用过高，以及播放页转场、迷你播放栏显示等问题。",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "minOSVersion": "16.0",
+          "sha256": "282a00b780a00fc96f3bc8834e0fec045cfd2f2b17370986bbbda979529ddcc5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+        }
+      }
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "轻量、无广告的第三方知乎客户端",
+      "localizedDescription": "知乎--（Zhihu Minus Minus）是轻量、无广告的第三方知乎客户端，支持浏览、搜索、收藏和创作，也支持游客浏览、多账号切换、主题与阅读偏好、关键词过滤、划线评论与知乎日报。\n\n本项目与知乎及其关联公司无隶属、授权或背书关系，依赖的非公开接口可能随服务端变化而失效。iOS 版需侧载安装。",
+      "iconURL": "https://pawnzzi.github.io/sidestore-source/icons/zhihu-minus.png",
+      "tintColor": "#0084FF",
+      "category": "social",
+      "version": "0.10.3",
+      "versionDate": "2026-12-16T15:01:43Z",
+      "versionDescription": "新增：设置中增加「知乎网页版」，可在应用内浏览并拦截外部应用跳转。\n\n优化与修复：改进 iOS 底部导航栏与首页标签触感反馈；修复话题「精华」「等待回答」列表加载异常、回答预览加载失败提示与正文图片加载问题；同步更新依赖。\n\n注意：v0.10.3 最低要求 iOS 16.4；iOS 15.1–16.3 可使用上游 v0.9.3。",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "size": 15361147,
+      "versions": [
+        {
+          "version": "0.10.3",
+          "buildVersion": "1",
+          "date": "2026-12-16T15:01:43Z",
+          "localizedDescription": "新增：设置中增加「知乎网页版」，可在应用内浏览并拦截外部应用跳转。\n\n优化与修复：改进 iOS 底部导航栏与首页标签触感反馈；修复话题「精华」「等待回答」列表加载异常、回答预览加载失败提示与正文图片加载问题；同步更新依赖。\n\n注意：v0.10.3 最低要求 iOS 16.4；iOS 15.1–16.3 可使用上游 v0.9.3。",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
+          "minOSVersion": "16.4",
+          "sha256": "8315aa449f9412fc38cfc49851e5d87963dfca7787908301a031b2eb9ca73160"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
+        }
+      }
+    },
+    {
+      "name": "RubyReel",
+      "bundleIdentifier": "com.example.RubyReel",
+      "developerName": "mengangs",
+      "subtitle": "Ruby · 专为 iOS 26+ 打造的暗夜短剧影院",
+      "localizedDescription": "Ruby（RubyReel）是一款使用 SwiftUI、UIKit、AVFoundation 与 AVKit 构建的原生短剧影院，提供三槽位预加载播放器、120Hz 弹幕、离线缓存、私人观影账本、3D 观影记忆馆与 JSON 备份。\n\n当前 IPA 的显示名为「Ruby」、Bundle ID 为 com.example.RubyReel，仅支持 iOS 26.0 及以上。仓库提供的是官方未签名通用分发包，不含个人签名证书。",
+      "iconURL": "https://pawnzzi.github.io/sidestore-source/icons/rubyreel.png",
+      "tintColor": "#FF2338",
+      "category": "entertainment",
+      "version": "1.3.0",
+      "versionDate": "2026-11-28T07:22:11Z",
+      "versionDescription": "新增「观影档案与暗夜剧场」：私人观影回顾与本地观影账本、3D 观影记忆馆、实体影院票根、详情页「选集 | 剧评」双 Tab，以及 120Hz 弹幕实时预览。",
+      "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "size": 18250626,
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "12",
+          "date": "2026-11-28T07:22:11Z",
+          "localizedDescription": "新增「观影档案与暗夜剧场」：私人观影回顾与本地观影账本、3D 观影记忆馆、实体影院票根、详情页「选集 | 剧评」双 Tab，以及 120Hz 弹幕实时预览。",
+          "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "size": 18250626,
+          "minOSVersion": "26.0",
+          "sha256": "c867eece8db6fd3fce78be3a55c86763718ab7c0f759d7d83ef0b4df70ec3f5a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将登录二维码保存到系统相册，方便在单台设备上使用相册扫码登录。"
+        }
+      }
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "纯壳多源视频客户端 · 不自带视频源",
+      "localizedDescription": "HGhubX 是跨平台纯壳视频客户端，不内置任何视频源，需要自行接入第三方插件与订阅。支持多源收藏合并、自动与快速切源、多源聚合搜索、弹幕、画中画、跳过片头片尾与离线式数据迁移；iOS 版不含画面增强与平衡音量。\n\n项目采用 PolyForm Noncommercial 1.0.0 非商业许可，仅供个人学习、研究与自用；请遵守作者的使用须知及所在地区法律法规。",
+      "iconURL": "https://pawnzzi.github.io/sidestore-source/icons/hghubx.png",
+      "tintColor": "#06465B",
+      "category": "entertainment",
+      "version": "3.10.0",
+      "versionDate": "2026-12-26T16:25:26Z",
+      "versionDescription": "全新影院曜石配色与液态玻璃界面；新增分类页跨频道焦点轮播、定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持；优化启动、切换页面与缓存性能，并修复移动端手势和 HEVC 设备播放兼容问题。",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+      "size": 8290643,
+      "versions": [
+        {
+          "version": "3.10.0",
+          "buildVersion": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "localizedDescription": "全新影院曜石配色与液态玻璃界面；新增分类页跨频道焦点轮播、定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持；优化启动、切换页面与缓存性能，并修复移动端手势和 HEVC 设备播放兼容问题。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
+          "minOSVersion": "15.0",
+          "sha256": "7d60e0966a84c06e5314efac433c526d6e8ba0f605c08fcbd990a0a99a73c393"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "扫描局域网设备二维码以连接并同步数据",
+          "NSLocalNetworkUsageDescription": "发现并连接同一局域网内的其他 HGhubX 设备，用于传输视频源、同步记录与跨设备接力"
+        }
+      }
+    }
+  ],
+  "news": []
+}

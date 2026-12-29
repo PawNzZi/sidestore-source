@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182b">
+  <title>PawNzZi 应用源 · SideStore / AltStore</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0d1322; --panel:#172238; --line:#2a3a57; --text:#edf3ff; --muted:#a9b8d4; --accent:#8ea7ff; }
+    * { box-sizing:border-box; } body { margin:0; background:radial-gradient(1200px 600px at 20% -10%,#243867 0,transparent 65%),var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+    main { max-width:960px; margin:auto; padding:56px 22px 72px; } header { display:flex; gap:24px; align-items:center; margin-bottom:30px; }
+    header img { border-radius:28px; box-shadow:0 20px 60px #0008; } h1 { font-size:clamp(30px,5vw,46px); margin:0 0 6px; letter-spacing:-1px; } .lead { color:var(--muted); margin:4px 0; }
+    .install { background:linear-gradient(135deg,#1c2c50,#151e34); border:1px solid var(--line); border-radius:24px; padding:24px; margin:26px 0 34px; }
+    .install h2 { margin:0 0 8px; font-size:22px; } .buttons { display:flex; flex-wrap:wrap; gap:12px; margin:16px 0 8px; }
+    a.button { display:inline-block; border-radius:999px; padding:10px 20px; text-decoration:none; font-weight:700; color:#0b1020; background:var(--accent); }
+    a.button.secondary { background:transparent; color:var(--text); border:1px solid var(--line); } button.copy { font:inherit; cursor:pointer; }
+    code.url { display:block; overflow-wrap:anywhere; background:#0a1120; border:1px solid var(--line); border-radius:12px; padding:10px 14px; color:#c8d7ff; }
+    .card { display:flex; gap:22px; background:#121b2ecc; border:1px solid var(--line); border-radius:24px; padding:24px; margin:18px 0; }
+    .app-icon { flex:0 0 auto; border-radius:24px; } .card-body { min-width:0; } h2 { margin:0 0 4px; font-size:25px; }
+    .version { font-size:14px; font-weight:500; color:var(--accent); vertical-align:middle; } .subtitle { color:#d9e4ff; font-weight:600; margin:0 0 8px; }
+    .meta { color:var(--muted); font-size:14px; } .links { display:flex; flex-wrap:wrap; gap:10px; font-size:14px; } a { color:var(--accent); }
+    footer { color:var(--muted); font-size:13px; margin-top:34px; border-top:1px solid var(--line); padding-top:20px; }
+    @media (max-width:620px) { main { padding-top:34px; } header { align-items:flex-start; } header img { width:96px; height:96px; border-radius:23px; } .card { padding:19px; gap:16px; } .app-icon { width:76px; height:76px; border-radius:18px; } }
+  </style>
+</head>
+<body><main>
+  <header>
+    <img src="icons/source.png" width="132" height="132" alt="应用源图标">
+    <div><h1>PawNzZi 应用源</h1><p class="lead">Coda · 知乎-- · RubyReel · HGhubX</p><p class="lead">SideStore / AltStore 兼容源 · 快照 2026-12-29</p></div>
+  </header>
+  <section class="install">
+    <h2>在 iPhone 上添加</h2>
+    <p>已安装 SideStore 时，点一下即可添加；也可以复制下面的源地址，在 SideStore → Sources 中手动粘贴。</p>
+    <div class="buttons"><a class="button" href="sidestore://source?url=https%3A%2F%2Fpawnzzi.github.io%2Fsidestore-source%2Fsource.json">一键添加到 SideStore</a><button class="button secondary copy" type="button" data-copy="https://pawnzzi.github.io/sidestore-source/source.json">复制源地址</button><a class="button secondary" href="source.json">查看 source.json</a></div>
+    <code class="url">https://pawnzzi.github.io/sidestore-source/source.json</code>
+    <p class="lead">当前提供 4 个应用。所有 IPA 均从各作者的官方 GitHub Release 直接下载，本页不转存安装包。</p>
+  </section>
+  
+      <article class="card">
+        <img class="app-icon" src="icons/coda.png" width="112" height="112" alt="Coda 图标">
+        <div class="card-body">
+          <h2>Coda <span class="version">v0.1.7</span></h2>
+          <p class="subtitle">原生音乐客户端 · Native music client</p>
+          <p>Coda 是独立维护的原生 SwiftUI 音乐客户端，面向 iPhone、iPad 与 Mac。应用本身不内置任何音乐平台，平台与音源由用户自行安装的第三方插件提供，支持原生播放、歌词与歌单管理。
+
+iOS 版为未签名 IPA，需要由 SideStore 等工具使用你的 Apple ID 签名安装。安装后请先在「设置 › 插件」添加插件，才能搜索和播放在线内容。</p>
+          <p class="meta">开发者：Wow-CaiCai · 最低 iOS 16.0 · 10.73 MiB</p>
+          <p class="links"><a href="https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa">查看原始 Release</a><span>·</span><a href="https://pawnzzi.github.io/sidestore-source/icons/coda.png">应用图标</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="app-icon" src="icons/zhihu-minus.png" width="112" height="112" alt="知乎-- 图标">
+        <div class="card-body">
+          <h2>知乎-- <span class="version">v0.10.3</span></h2>
+          <p class="subtitle">轻量、无广告的第三方知乎客户端</p>
+          <p>知乎--（Zhihu Minus Minus）是轻量、无广告的第三方知乎客户端，支持浏览、搜索、收藏和创作，也支持游客浏览、多账号切换、主题与阅读偏好、关键词过滤、划线评论与知乎日报。
+
+本项目与知乎及其关联公司无隶属、授权或背书关系，依赖的非公开接口可能随服务端变化而失效。iOS 版需侧载安装。</p>
+          <p class="meta">开发者：huamurui · 最低 iOS 16.4 · 14.65 MiB</p>
+          <p class="links"><a href="https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa">查看原始 Release</a><span>·</span><a href="https://pawnzzi.github.io/sidestore-source/icons/zhihu-minus.png">应用图标</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="app-icon" src="icons/rubyreel.png" width="112" height="112" alt="RubyReel 图标">
+        <div class="card-body">
+          <h2>RubyReel <span class="version">v1.3.0</span></h2>
+          <p class="subtitle">Ruby · 专为 iOS 26+ 打造的暗夜短剧影院</p>
+          <p>Ruby（RubyReel）是一款使用 SwiftUI、UIKit、AVFoundation 与 AVKit 构建的原生短剧影院，提供三槽位预加载播放器、120Hz 弹幕、离线缓存、私人观影账本、3D 观影记忆馆与 JSON 备份。
+
+当前 IPA 的显示名为「Ruby」、Bundle ID 为 com.example.RubyReel，仅支持 iOS 26.0 及以上。仓库提供的是官方未签名通用分发包，不含个人签名证书。</p>
+          <p class="meta">开发者：mengangs · 最低 iOS 26.0 · 17.41 MiB</p>
+          <p class="links"><a href="https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa">查看原始 Release</a><span>·</span><a href="https://pawnzzi.github.io/sidestore-source/icons/rubyreel.png">应用图标</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="app-icon" src="icons/hghubx.png" width="112" height="112" alt="HGhubX 图标">
+        <div class="card-body">
+          <h2>HGhubX <span class="version">v3.10.0</span></h2>
+          <p class="subtitle">纯壳多源视频客户端 · 不自带视频源</p>
+          <p>HGhubX 是跨平台纯壳视频客户端，不内置任何视频源，需要自行接入第三方插件与订阅。支持多源收藏合并、自动与快速切源、多源聚合搜索、弹幕、画中画、跳过片头片尾与离线式数据迁移；iOS 版不含画面增强与平衡音量。
+
+项目采用 PolyForm Noncommercial 1.0.0 非商业许可，仅供个人学习、研究与自用；请遵守作者的使用须知及所在地区法律法规。</p>
+          <p class="meta">开发者：zxsos · 最低 iOS 15.0 · 7.91 MiB</p>
+          <p class="links"><a href="https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa">查看原始 Release</a><span>·</span><a href="https://pawnzzi.github.io/sidestore-source/icons/hghubx.png">应用图标</a></p>
+        </div>
+      </article>
+  <footer>
+    <p>非官方合集，与四位作者及 SideStore 官方无隶属关系。应用权利与许可以各自仓库为准；是否适合你的系统版本与用途请自行确认。侧载签名由 SideStore 使用你的 Apple ID 完成。</p>
+    <p><a href="https://github.com/PawNzZi/sidestore-source">GitHub 仓库</a> · <a href="source.json">原始 JSON</a></p>
+  </footer>
+</main>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy');
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { b.textContent = '已复制'; });
+    else { var a=document.createElement('textarea'); a.value=text; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); b.textContent='已复制'; } catch(e) {} a.remove(); }
+  });
+});
+</script>
+</body></html>
